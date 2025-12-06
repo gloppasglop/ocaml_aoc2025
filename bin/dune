@@ -17,3 +17,8 @@
  (public_name day4)
  (name day4)
  (libraries base stdio angstrom ocaml_aoc2025))
+
+(executable
+ (public_name day5)
+ (name day5)
+ (libraries base stdio angstrom ocaml_aoc2025))
