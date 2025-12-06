@@ -1,4 +1,19 @@
 (executable
  (public_name day1)
  (name day1)
- (libraries base stdio ocaml_aoc2025))
+ (libraries base stdio angstrom ocaml_aoc2025))
+
+(executable
+ (public_name day2)
+ (name day2)
+ (libraries base stdio angstrom ocaml_aoc2025))
+
+(executable
+ (public_name day3)
+ (name day3)
+ (libraries base stdio angstrom ocaml_aoc2025))
+
+(executable
+ (public_name day4)
+ (name day4)
+ (libraries base stdio angstrom ocaml_aoc2025))
